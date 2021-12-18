@@ -1,0 +1,60 @@
+Our online activity is mostly focused on our __chatrooms__. Because there are people among us with various preferences regarding the chat technologies used, the same chatrooms are available in form of IRC, Matrix and Telegram channels – bridged with each other. Currently (the end of 2021), definitely the most popular chat system among us is Telegram – but also Matrix and IRC users participate in the discussions.
+
+> If you feel a need to bridge another chat system, please read the [disclaimer](#Disclaimer).
+
+## Our chatrooms
+### Hakierspejs Łódź (the main one)
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hakierspejs">t.me/hakierspejs</a></td> </tr>
+<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs">#hakierspejs at irc.libera.chat</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz:hackerspace.pl">#hs-ldz:hackerspace.pl</a></td> </tr>
+</table>
+
+Our main tool of communication. We talk here about topics related to the life of our Hackerspace society and about everything at least loosely related to IT, open source, science and technology. We are trying to avoid topics which might be controversial.
+
+### HSŁ24
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hsl_info">t.me/hsl_info</a></td> </tr>
+<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-info">#hakierspejs-info at irc.libera.chat</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-24:hackerspace.pl">#hs-ldz-24:hackerspace.pl</a></td> </tr>
+</table>
+
+Hackerspace announcement board. On Telegram it's turned into slow mode, each user can send at most a single message every 15 minutes. We post here all important information, questions and notifications about changes. A good practice is not muting this channel.
+
+### HSŁ: 🦄posty (_🦄posts_)
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hakierspejs_spam">t.me/hakierspejs_spam</a></td> </tr>
+<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-offtop">#hakierspejs-offtop at irc.libera.chat</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-offtopic:hackerspace.pl">#hs-ldz-offtopic:hackerspace.pl</a></td> </tr>
+</table>
+
+The second HSŁ channel, for talks on more loose topics and for posting memes. The name comes from the unicorn of Łódź.
+
+### HSŁ: posty wyklęte (_cursed off posts_)
+<table>
+<tr> <td>We aren't posting the link deliberately – but it's not difficult to find.</td> </tr>
+</table>
+
+A channel with the moderation limited to the minimum, out of the control of the Association authorities. You can write about politics and controversial issues. If you have doubts if you can post something on the main channel – the best idea is to do it here.
+
+### HSŁ: Spacerspejs (_walk-a-space_)
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/joinchat/UYf2ONtNj21J1DS6">t.me/joinchat/UYf2ONtNj21J1DS6</a></td> </tr>
+<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-walks">#hakierspejs-walks at irc.libera.chat</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-spacerspejs:hackerspace.pl">#hs-ldz-spacerspejs:hackerspace.pl</a></td> </tr>
+</table>
+
+Though it may seem different, one sometimes has to leave the basement. Even a hacker needs fresh air. This channel is for arranging walks and trips and for posting live photos from interesting places in the real world.
+
+### HSŁ: Maszynownia (_machine room_)
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hslodzbot">t.me/hslodzbot</a></td> </tr>
+<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-machines">#hakierspejs-machines at irc.libera.chat</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-machines:matrix.org">#hs-ldz-machines:matrix.org</a></td> </tr>
+</table>
+
+A channel used for testing bots. Also various technical notifications are sent on it, for example about failures or restarts of various bots. Of course it can also be used as the third channel for discussions, if there is such a need. Mod permissions are granted to everyone who asks for them.
+
+
+## Disclaimer
+According to the [do-ocracy](https://www.noisebridge.net/wiki/Do-ocracy) philosophy – if you don't like any of the mentioned chat systems, there is nothing wrong if you bridge another. Mind that it's best to bridge with IRC or Matrix, as on Telegram bots cannot see other bots (and this way by bridging your channel with Telegram, you won't be able to see the posts coming from the IRC and Matrix bridges). Currently (at the end of 2021), for bridging IRC, Matrix and Telegram with each other, we are using [Matterbridge](https://github.com/42wim/matterbridge), which makes it easy to bridge other chat systems – but remember that it may be out of date; the architecture of our bridges has already changed multiple times.
