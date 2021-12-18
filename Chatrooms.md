@@ -2,6 +2,8 @@ Our online activity is mostly focused on our __chatrooms__. Because there are pe
 
 > If you feel a need to bridge another chat system, please read the [disclaimer](#Disclaimer).
 
+The language we usually use on our chatrooms (as for the end of 2021) is Polish, but don't fear posting in English. Most of us can speak it well and we'll switch to English whenever there is such a need. Some of us can also speak at least some Russian, German, French or Esperanto.
+
 ## Our chatrooms
 ### Hakierspejs Łódź (the main one)
 <table>
@@ -57,4 +59,4 @@ A channel used for testing bots. Also various technical notifications are sent o
 
 
 ## Disclaimer
-According to the [do-ocracy](https://www.noisebridge.net/wiki/Do-ocracy) philosophy – if you don't like any of the mentioned chat systems, there is nothing wrong if you bridge another. Mind that it's best to bridge with IRC or Matrix, as on Telegram bots cannot see other bots (and this way by bridging your channel with Telegram, you won't be able to see the posts coming from the IRC and Matrix bridges). Currently (at the end of 2021), for bridging IRC, Matrix and Telegram with each other, we are using [Matterbridge](https://github.com/42wim/matterbridge), which makes it easy to bridge other chat systems – but remember that it may be out of date; the architecture of our bridges has already changed multiple times.
+According to the [do-ocracy](https://www.noisebridge.net/wiki/Do-ocracy) philosophy – if you don't like any of the mentioned chat systems, there is nothing wrong if you bridge another. Mind that it's best to bridge with IRC or Matrix, as on Telegram bots cannot see other bots (and this way by bridging your channel with Telegram, you won't be able to see the posts coming from the IRC and Matrix bridges). Currently (at the end of 2021), for bridging IRC, Matrix and Telegram with each other, we are using [Matterbridge](https://github.com/42wim/matterbridge), which makes it easy to bridge other chat systems – but remember that this may be out of date; the architecture of our bridges has already changed multiple times.
