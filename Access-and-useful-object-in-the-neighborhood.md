@@ -95,44 +95,44 @@ A private bike can be parked in the backyard of our building, or inside the Spac
 
 ### Other
 
-* market budowlany – Leroy Merlin w Manufakturze (j.w. – fizycznie jest pod Auchanem); Castorama i Obi w pobliżu Pasażu Łódzkiego (taki sam dojazd)
+* DIY store – Leroy Merlin in Manufaktura (like above – physically it is right under Auchan); Castorama and Obi nar Pasaż Łódzki (the same access)
 
-* market z elektroniką – najbliżej komunikacją: Saturn w Manufakturze, na drugim końcu Manufaktury jest RTV Euro AGD, ww. Pasażu Łódzkim także jest RTV Euro AGD; Media Markt w Galerii Łódzkiej, Media Expert w Sukcesji (aktualnie zamknięte z uwagi na bankructwo Sukcesji)
+* consumer electronics supermarket – nearest by public transport: Saturn in Manufaktura, at the other end there is RTV Euro AGD, in Pasaż Łódzki there is also an RTV Euro AGD; Media Markt in Galeria Łódzka, Media Expert in Sukcesja (currently closed because of the bankruptcy of Sukcesja)
 
 ## ATMs
 
-Są na Żeromskiego w kierunku placu Barlickiego.
+There are some in Żeromskiego street towards Barlicki Square.
 
 ## Electronic components store
 
-**GZZ Zieleniewicz na Północnej**? jest coś bliżej? – dojazd tramwaj 15 – 7 minut do Pomorska/Wschodnia i dalej 350 m z buta, bądź 5 do Nowomiejska/Północna i 250 m z buta
+**GZZ Zieleniewicz in Północna**
 
-**Elektra na Kopcińskiego przy Narutowicza** – dojazd autobus Z13 – 20 minut do Narutowicza/Kopcińskiego i dalej 100 m z buta
+**Elektra in Kopcińskiego near Narutowicza**
 
-**Zieleniewicz na Rzgowskiej** – dojazd autobusem 74A/74B do pl. Niepodległości 21 minut + 200 m piechotą
+**Zieleniewicz in Rzgowska**
 
 ## Parcel stations
 
-* [LOD50M, ul. Zielona 51 (koło Pogonowskiego)](https://inpost.pl/paczkomat-lodz-lod50m-zielona-paczkomaty-lodzkie)
-* [LOD10M, ul. Plac Barlickiego 5 (koło Małej)](https://inpost.pl/paczkomat-lodz-lod10m-plac-barlickiego-paczkomaty-lodzkie)
-* [LOD45M, ul. 6 sierpnia 29 (trochę dalej, koło Małej)](https://inpost.pl/paczkomat-lodz-lod45m-6-sierpnia-paczkomaty-lodzkie)
-* [LOD25N, ul. Gdańska 81 (najdalej)](https://inpost.pl/paczkomat-lodz-lod25n-gdanska-paczkomaty-lodzkie)
+* [LOD50M, ul. Zielona 51 (near Pogonowskiego)](https://inpost.pl/paczkomat-lodz-lod50m-zielona-paczkomaty-lodzkie)
+* [LOD10M, ul. Plac Barlickiego 5 (near Mała)](https://inpost.pl/paczkomat-lodz-lod10m-plac-barlickiego-paczkomaty-lodzkie)
+* [LOD45M, ul. 6 sierpnia 29 (slightly further, near Mała)](https://inpost.pl/paczkomat-lodz-lod45m-6-sierpnia-paczkomaty-lodzkie)
+* [LOD25N, ul. Gdańska 81 (furthest away)](https://inpost.pl/paczkomat-lodz-lod25n-gdanska-paczkomaty-lodzkie)
 
 ## Food
 
 ### Kebab
-~Za rogiem, na Żeromskiego, niemal na wprost rynku, jest lokal z kebabem – podróba Zahira (bodaj Friends Kebab). Nie jest może najlepsze, ale jest zjadliwe.~ Aktualnie Friends się zamknął, ale w tym samym lokalu ma się otworzyć Zahir.
+At the corner, in Żeromskiego street, nearly right opposite to the market, there is a kebab place. It used to be Friends Kebab, a counterfeit of a known and good local branch Zahir. Now it's closed and Zahir is going to open there soon.
 
-W Spejsie jest ulotka Zahira. Jesteśmy w zasięgu dowozów.
+There is a Zahir leaflet in the Space. We are covered by their deliveries.
 
 ### Asian
-Ha-long za rogiem na Żeromskiego.
+Ha-long in Żeromskiego at the corner.
 
 ### Pizza
-W Spejsie jest ulotka Biesiadowa. Jesteśmy w zasięgu dowozów.
+There is a Biesiadowo leaflet in the Space. We are covered by their deliveries.
 
 ### Polish cuisine
 
 ## Pub
 
-Covid, i tak są zamknięte.
+Covid, they are closed anyway.
