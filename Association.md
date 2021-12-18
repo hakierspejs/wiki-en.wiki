@@ -2,7 +2,7 @@ Supervision over the infrastructure of our Hackerspace belongs to the **Stowarzy
 
 According to the [Statute](https://statut.hs-ldz.pl/) of our association, being its member obligates to paying regular membership fees and gives the privilege of almost unlimited access to the Hackerspace infrastructure, including entrance to the HQ at any moment.
 
-To become a formal member, read the [Statute](https://statut.hs-ldz.pl/) (currently only a Polish version is available), make sure you agree with it, fill in the [membership declaration](https://raw.githubusercontent.com/hakierspejs/statut/master/deklaracja/deklaracja.pdf) and bring it to someone from the Management Board. Next, contact Alex (@a44ce20e03 on Telegram), so that he will grant you access to the HQ.
+To become a formal member, read the [Statute](https://statut.hs-ldz.pl/) (_currently only a Polish version is available_), make sure you agree with it, fill in the [membership declaration](https://raw.githubusercontent.com/hakierspejs/statut/master/deklaracja/deklaracja.pdf) and bring it to someone from the Management Board. Next, contact Alex (@a44ce20e03 on Telegram), so that he will grant you access to the HQ.
 
 ## Management Board
 The current Management Board members are:
