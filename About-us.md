@@ -7,7 +7,7 @@ We are still at the early stage of our existence. However, we have already gathe
 
 You can:
 * be a member of our society – join our internet chats, [sign up to a mailing list](https://lista.hs-ldz.pl/), participate in the meetings – it costs nothing,
-* become a member of the Association – sign the [member declaration](https://raw.githubusercontent.com/hakierspejs/statut/master/deklaracja/deklaracja.pdf), start paying the membership fees and obtain the right to use the HS infrastructure fully, including the right to enter to our HQ at any moment.
+* become a member of the [[Association]] – sign the [member declaration](https://raw.githubusercontent.com/hakierspejs/statut/master/deklaracja/deklaracja.pdf), start paying the membership fees and obtain the right to use the HS infrastructure fully, including the right to enter to our HQ at any moment.
 
 Involve! 
 
