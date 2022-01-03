@@ -1,5 +1,5 @@
 ***
-**[!!!]** Due to a technical failure, IRC temporarily **is not bridged** with the other chats. We suggest using Telegram or Matrix.
+**[!!!]** Due to a technical failure, IRC temporarily **is not bridged** with the other chats. We suggest using Telegram or Matrix. **[!!!]**
 ***
 Our online activity is mostly focused on our __chatrooms__. Because there are people among us with various preferences regarding the chat technologies used, the same chatrooms are available in form of IRC, Matrix and Telegram channels – bridged with each other. Currently (the end of 2021), definitely the most popular chat system among us is Telegram – but also Matrix and IRC users participate in the discussions.
 
