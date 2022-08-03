@@ -1,4 +1,4 @@
-Our online activity is mostly focused on our __chatrooms__. Because there are people among us with various preferences regarding the chat technologies used, the same chatrooms are available in form of IRC, Matrix and Telegram channels – bridged with each other. Currently (the end of 2021), definitely the most popular chat system among us is Telegram – but also Matrix and IRC users participate in the discussions.
+Our online activity is mostly focused on our __chatrooms__. Because there are people among us with various preferences regarding the chat technologies used, the same chatrooms are available in form of IRC, Matrix and Telegram channels – bridged with each other. Currently (the end of 2021), definitely the most popular chat system among us is Telegram – [but thanks to bridging](https://github.com/hakierspejs/wiki/wiki/Mostkowanie-kana%C5%82%C3%B3w) also Matrix and IRC users participate in the discussions.
 
 > If you feel a need to bridge another chat system, please read the [disclaimer](#Disclaimer).
 
