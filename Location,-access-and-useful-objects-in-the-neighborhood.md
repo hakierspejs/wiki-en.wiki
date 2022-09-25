@@ -5,7 +5,7 @@ This page documents the location of Hakierspejs and its neighborhood from the pe
 Our HQ does not have a strict apartment number, so our address is something like this:
 
 Hakierspejs \
-the first door on the right in the gate \
+the building at the end of the backyard, across it \
 Zielona 30 \
 90-414 Łódź \
 Poland
