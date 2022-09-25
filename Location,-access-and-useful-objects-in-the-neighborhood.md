@@ -7,7 +7,7 @@ Our HQ does not have a strict apartment number, so our address is something like
 Hakierspejs \
 the building at the end of the backyard, across it \
 Zielona 30 \
-90-414 Łódź \
+90-604 Łódź \
 Poland
 
 * [Google Maps](https://goo.gl/maps/XC74GE1oHAA8xfcy6)
