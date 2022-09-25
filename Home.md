@@ -2,6 +2,9 @@
 
 We are a hackerspace in Łódź, Poland. We exist since 2020, January 15th (our very first meeting). We make projects. Our online activity is focused on [[Telegram, Matrix and IRC|Chatrooms]]. We are based in [[30, Zielona street|Access and useful objects in the neighborhood]].
 
+(We are currently moving to a new place at the same address. We have left the old place and we are renovating the new one. Because of that, the functionality of our place is limited to the minimum. We are open to any help with the renovation.)
+
+
 Check the date of the next meeting / open day on [Meetup](https://www.meetup.com/Hakierspejs-%C5%81od%C5%BA/).
 
 ***
