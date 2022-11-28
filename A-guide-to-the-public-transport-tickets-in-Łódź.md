@@ -1,6 +1,6 @@
 This info may be useful for the people who aren't from Łódź and who want to visit our HS. It's often a challenge when we arrive at a new city to find out how to buy a public transport ticket...
 
-* the ticket system of the Łódź public transport is based on time-limited tickets – for 20, 40 or 60 minutes
+* the ticket system of the Łódź public transport is based on time-limited tickets – valid for 20, 40 or 60 minutes
   * there are no single-ride tickets
   * so before buying the ticket, you have to check how much time the ride will take
   * if you are running out of ticket time, you can buy a surcharge ticket in a ticket vending machine or in the app; such a ticket must be validated or bought (online) before the original ticket expires
