@@ -58,7 +58,7 @@ Slightly nearer – at Więckowskiego/Pogonowskiego, 350 m from HS, you can boar
     * walk to _Rondo Inwalidów_, board the tram 10A/10B towards _Retkinia_, leave at _Żeromskiego_ and switch there to the tram 15/17 to _Telefoniczna Zajezdnia_, leave at _Gdańska/Zielona_
     * walk to _Rondo Inwalidów_, board the tram 9 to _Helenówek_, leave at _Tuwima_ on a road bridge, under which we board the bus 83 in the western direction; we leave it at _pl. Barlickiego_
     * walk to _Rondo Inwalidów_, board the tram 6 towards _Zgierz_; we leave at _Zachodnia/Więckowskiego_, from where we have about 800 m to HS – you can walk or foot, have a ride on a city bike or an e-scooter, or switch at the same intersection to the bus Z13 going in the western direction (to _Legionów/Włókniarzy_), from which we leave at _pl. Barlickiego_
-    * the walk to _Rondo Inwalidów_ can also be replaced with a bus 75A/75B ride, for example to the _Rokicińska/Maszynowa_ stop (or any other up to _Piłsudskiego/Śmigłego-Rydza_) – where a transfer to one of the trams: 10A/10B, 9 or 7 is possible; at Śmigłego-Rydza it's also possible to transfer to the bus Z13, which goes directly to Space
+    * the walk to _Rondo Inwalidów_ can also be replaced with a bus 75A/75B ride, for example to the _Rokicińska/Maszynowa_ stop (or any other up to _Piłsudskiego/Śmigłego-Rydza_) – where a transfer to one of the trams: 10A/10B, 9 or 6 is possible; at Śmigłego-Rydza it's also possible to transfer to the bus Z13, which goes directly to Space
 
 ## By bicycle
 
