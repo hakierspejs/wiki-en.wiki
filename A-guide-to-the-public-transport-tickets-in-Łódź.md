@@ -4,7 +4,7 @@ This info may be useful for the people who aren't from Łódź and who want to v
   * there are no single-ride tickets
   * so before buying the ticket, you have to check how much time the ride will take
   * if you are running out of ticket time, you can buy a surcharge ticket in the ticket vending machine or in the app; such a ticket must be validated or bought (online) before the original ticket expires
-* often, as a form of help for the passengers because of the extensive upgrade and maintenance works in the city, the duration of tickets is extended: from 20 to 40 minutes and from 40 to 60 minutes
+* often, as a form of help for the passengers because of the extensive upgrade and maintenance works in the city, the duration of tickets becomes extended: from 20 to 40 minutes and from 40 to 60 minutes
   * in such a case, 60-minute tickets make no sense
   * it's a paradox, but then a ticket valid, for example, for 40 minutes, is still officially called a "20-minute ticket"
   * currently (September/December 2022) such a situation takes place
