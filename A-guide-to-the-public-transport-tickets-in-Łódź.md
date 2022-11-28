@@ -8,7 +8,7 @@ This info may be useful for the people who aren't from Łódź and who want to v
   * in such a case, 60-minute tickets make no sense
   * it's a paradox, but then a ticket valid, for example, for 40 minutes, is still officially called a "20-minute ticket"
   * currently (September/December 2022) such a situation takes place
-* there are also daily tickets – valid until 12 at night on the specific day
+* there are also daily tickets – valid until the midnight of the specific day
 * the easiest way to check the current ticket prices is [the MPK website](http://mpk.lodz.pl/showarticleslist.action?category=1267&Aktualna+taryfa)
 * on nearly all buses and trams there are ticket vending machines, tickets aren't sold by the vehicle drivers
   * the bus lines: 201 and 202 are an exception from this rule – there is no way to buy a ticket on those buses
