@@ -8,7 +8,7 @@ To become a formal member, read the [Statute](https://statut.hs-ldz.pl/) (_curre
 The current (for the 20 December 2022 – 19 December 2024 term) Management Board members are:
 * @d33tah
 * @kujaw
-* @thinkofher
+* @gazowany_smalec
 * @SP7Q
 
 The detailed role of the Management Board is described in the Statute, but it mostly involves taking care of the Hackerspace budget and representing our organization in front of other organizations and of public authorities. In practice, the Management Board also deals with solving conflicts within our society.
