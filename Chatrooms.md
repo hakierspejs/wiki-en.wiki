@@ -32,6 +32,15 @@ Hackerspace announcement board. On Telegram it's turned into slow mode, each use
 
 The second HSŁ channel, for talks on more loose topics and for posting memes. The name comes from the unicorn of Łódź.
 
+### HSŁ: AI
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/+3A84Gc2v__A2MWM0">t.me/+3A84Gc2v__A2MWM0</a></td> </tr>
+<tr> <td><strong>IRC</strong></td> <td>--</td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td>--</td> </tr>
+</table>
+
+The channel for all topics related to AI. Made not to overload the main channel with AI-related topics.
+
 ### HSŁ: posty wyklęte (_cursed off posts_)
 <table>
 <tr> <td>We aren't posting the link deliberately – but it's not difficult to find.</td> </tr>
