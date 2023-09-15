@@ -17,7 +17,7 @@ Poland
 
 ## Car access
 
-You can park in the backyard of our building – contact someone of the members who is currently inside (or let us know on Telegram/Matrix/IRC, or call the telephone located inside: +48 42 203 20 50) – we will open the gate for you. Beware – the gate is a tight fit for a car.
+A single car can be parked in the backyard of our building – contact someone of the members who is currently inside (or let us know on Telegram/Matrix/IRC, or call the telephone located inside: +48 42 203 20 50) – we will open the gate for you if our parking space is free. Beware – the gate is a tight fit for a car.
 
 Another option is to park in the Barlicki square (_Zielony Rynek_ / Green Market), but those parking spots are within the [paid parking zone](https://uml.lodz.pl/komunikacja-i-transport/kierowca/parkowanie-platne/) – we are in the sub-zone B. If you have no idea how long you are gonna stay, instead of using the parking meters, we recommend payment with the CityParkApp or SkyCash apps. As opposed to the parking meter, they don't force you to declare the duration. You just click "start parking" and later "end parking", and you get automatically charged for the parking from your credit card or a virtual account in the app. Mind that parking is free of charge after 6 PM every day as well as all the day on weekends and public holidays.
 
@@ -50,7 +50,7 @@ Slightly nearer – at Więckowskiego/Pogonowskiego, 350 m from HS, you can boar
 ### Trains – access to HS from train stations
 * Ł. Fabryczna station – directly by bus Z13 (direction of _Legionów/Włókniarzy_ – the __eastwards__ stop), we leave at _pl. Barlickiego_
 * Ł. Kaliska station:
-  * from the stop in Bandurskiego Avenue – tram and bus combined stop, right under the train tracks: the bus 65B (direction of _Radogoszcz Wschód_), we leave at _pl. Barlickiego_ – _it's the recommended option (most frequent departures)_; or the bus 86 from the same stop, we leave at _Gdańska/Zielona_ (a slightly longer walk to the Space)
+  * from the stop in Bandurskiego Avenue – tram and bus combined stop, right under the train tracks: the bus 65B (direction of _Radogoszcz Wschód_) or the bus 86 from the same stop, we leave at _pl. Barlickiego_ – _it's the recommended option (most frequent departures)_
   * from the stop in Włókniarzy Avenue – bus stop at the nearby large street with a road overpass, the stop on the opposite side of the street from the station: the bus 65A (direction of _Radogoszcz Wschód_), we leave at _pl. Barlickiego_ – at the same stop, the buses 65B and 86 are also available
 * Ł. Widzew station:
   * it's probably most convenient to switch to any local train to the _Łódź Fabryczna_ train station (all __local__ trains accept the city public transport tickets and special local __zone__ tickets for those trains are also accepted in the city public transport; both types of tickets cost the same) and switch there to the bus Z13 (see above)
@@ -124,5 +124,6 @@ Ha-long in Żeromskiego at the corner.
 There is a Biesiadowo leaflet in the Space. We are covered by their deliveries.
 
 ### Polish cuisine
+"Zielona Mila" nearly just opposite the Space. It's edible and it's open until 6 PM on business days.
 
 ## Pub
