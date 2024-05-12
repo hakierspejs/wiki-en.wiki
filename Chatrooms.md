@@ -1,4 +1,4 @@
-Our online activity is mostly focused on our __chatrooms__. Because there are people among us with various preferences regarding the chat technologies used, the same chatrooms are available in form of IRC, Matrix and Telegram channels – bridged with each other. Currently (the end of 2021), definitely the most popular chat system among us is Telegram – [but thanks to bridging](https://github.com/hakierspejs/wiki/wiki/Mostkowanie-kana%C5%82%C3%B3w) also Matrix and IRC users participate in the discussions.
+Our online activity is mostly focused on our __chatrooms__. Because there are people among us with various preferences regarding the chat technologies used, the same chatrooms are available in form of Matrix and Telegram channels – bridged with each other. Currently (the end of 2021), definitely the most popular chat system among us is Telegram – [but thanks to bridging](https://github.com/hakierspejs/wiki/wiki/Mostkowanie-kana%C5%82%C3%B3w) also Matrix and IRC users participate in the discussions.
 
 > If you feel a need to bridge another chat system, please read the [disclaimer](#Disclaimer).
 
@@ -8,7 +8,7 @@ The language we usually use on our chatrooms (as for the end of 2021) is Polish,
 ### Hakierspejs Łódź (the main one)
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hakierspejs">t.me/hakierspejs</a></td> </tr>
-<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs">#hakierspejs at irc.libera.chat</a></td> </tr>
+<!-- <tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs">#hakierspejs at irc.libera.chat</a></td> </tr> -->
 <tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz:hackerspace.pl">#hs-ldz:hackerspace.pl</a></td> </tr>
 </table>
 
@@ -17,7 +17,7 @@ Our main tool of communication. We talk here about topics related to the life of
 ### HSŁ24
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hsl_info">t.me/hsl_info</a></td> </tr>
-<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-info">#hakierspejs-info at irc.libera.chat</a></td> </tr>
+<!-- <tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-info">#hakierspejs-info at irc.libera.chat</a></td> </tr> -->
 <tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-24:hackerspace.pl">#hs-ldz-24:hackerspace.pl</a></td> </tr>
 </table>
 
@@ -26,7 +26,7 @@ Hackerspace announcement board. On Telegram it's turned into slow mode, each use
 ### HSŁ: 🦄posty (_🦄posts_)
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hakierspejs_spam">t.me/hakierspejs_spam</a></td> </tr>
-<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-offtop">#hakierspejs-offtop at irc.libera.chat</a></td> </tr>
+<!-- <tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-offtop">#hakierspejs-offtop at irc.libera.chat</a></td> </tr> -->
 <tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-offtopic:hackerspace.pl">#hs-ldz-offtopic:hackerspace.pl</a></td> </tr>
 </table>
 
@@ -35,7 +35,7 @@ The second HSŁ channel, for talks on more loose topics and for posting memes. T
 ### HSŁ: AI
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/+3A84Gc2v__A2MWM0">t.me/+3A84Gc2v__A2MWM0</a></td> </tr>
-<tr> <td><strong>IRC</strong></td> <td>--</td> </tr>
+<!-- <tr> <td><strong>IRC</strong></td> <td>--</td> </tr> -->
 <tr> <td><strong>Matrix</strong></td> <td>--</td> </tr>
 </table>
 
@@ -51,7 +51,7 @@ A channel with the moderation limited to the minimum, out of the control of the 
 ### HSŁ: Spacerspejs (_walk-a-space_)
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/joinchat/UYf2ONtNj21J1DS6">t.me/joinchat/UYf2ONtNj21J1DS6</a></td> </tr>
-<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-walks">#hakierspejs-walks at irc.libera.chat</a></td> </tr>
+<!-- <tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-walks">#hakierspejs-walks at irc.libera.chat</a></td> </tr> -->
 <tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-spacerspejs:hackerspace.pl">#hs-ldz-spacerspejs:hackerspace.pl</a></td> </tr>
 </table>
 
@@ -60,7 +60,7 @@ Though it may seem different, one sometimes has to leave the basement. Even a ha
 ### HSŁ: Maszynownia (_machine room_)
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hslodzbot">t.me/hslodzbot</a></td> </tr>
-<tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-machines">#hakierspejs-machines at irc.libera.chat</a></td> </tr>
+<!-- <tr> <td><strong>IRC</strong></td> <td><a href="irc://irc.libera.chat/hakierspejs-machines">#hakierspejs-machines at irc.libera.chat</a></td> </tr> -->
 <tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-machines:matrix.org">#hs-ldz-machines:matrix.org</a></td> </tr>
 </table>
 
@@ -68,4 +68,4 @@ A channel used for testing bots. Also various technical notifications are sent o
 
 
 ## Disclaimer
-According to the [do-ocracy](https://www.noisebridge.net/wiki/Do-ocracy) philosophy – if you don't like any of the mentioned chat systems, there is nothing wrong if you bridge another. Mind that it's best to bridge with IRC or Matrix, as on Telegram bots cannot see other bots (and this way by bridging your channel with Telegram, you won't be able to see the posts coming from the IRC and Matrix bridges). Currently (at the end of 2021), for bridging IRC, Matrix and Telegram with each other, we are using [Matterbridge](https://github.com/42wim/matterbridge), which makes it easy to bridge other chat systems – but remember that this may be out of date; the architecture of our bridges has already changed multiple times.
+According to the [do-ocracy](https://www.noisebridge.net/wiki/Do-ocracy) philosophy – if you don't like any of the mentioned chat systems, there is nothing wrong if you bridge another. Mind that it's best to bridge with IRC or Matrix, as on Telegram bots cannot see other bots (and this way by bridging your channel with Telegram, you won't be able to see the posts coming from the Matrix bridge). Currently (in May 2024), for bridging Matrix and Telegram with each other, we are using [Matterbridge](https://github.com/42wim/matterbridge), which makes it easy to bridge other chat systems – but remember that this may be out of date; the architecture of our bridges has already changed multiple times.
