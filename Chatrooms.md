@@ -2,7 +2,7 @@ Our online activity is mostly focused on our __chatrooms__. Because there are pe
 
 > If you feel a need to bridge another chat system, please read the [disclaimer](#Disclaimer).
 
-The language we usually use on our chatrooms (as for the end of 2021) is Polish, but don't fear posting in English. Most of us can speak it well and we'll switch to English whenever there is such a need. Some of us can also speak at least some Russian, German, French or Esperanto.
+The language we usually use on our chatrooms (mid-May 2024) is Polish, but don't fear posting in English. Most of us can speak it well and we'll switch to English whenever there is such a need. Some of us can also speak at least some Russian, German, French or Esperanto.
 
 ## Our chatrooms
 ### Hakierspejs Łódź (the main one)
