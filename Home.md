@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/hakierspejs/wiki/master/media-w-wiki/hakierspejs.png" width="120px" align="right" />
+<img src="https://raw.githubusercontent.com/hakierspejs/wiki/master/media-w-wiki/logo/png/dla-jasnego-tla.png" width="120px" align="right" />
 
-We are a hackerspace in Łódź, Poland. We exist since 2020, January 15th (our very first meeting). We make projects. Our online activity is focused on [[Telegram, Matrix and IRC|Chatrooms]]. We are based in [[30, Zielona street|Location, access and useful objects in the neighborhood]].
+We are a hackerspace in Łódź, Poland. We exist since 2020, January 15th (our very first meeting). We make projects. Our online activity is focused on [[Telegram and Matrix|Chatrooms]]. We are based in [[30, Zielona street|Location, access and useful objects in the neighborhood]].
 
 Check the date of the next meeting / open day on [Meetup](https://www.meetup.com/Hakierspejs-%C5%81od%C5%BA/).
 
