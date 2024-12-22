@@ -80,7 +80,7 @@ Chatroom for talking about 3D printing. Originally created due to 3D printing wo
 <tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hsl-ham-radio:matrix.org">#hsl-ham-radio:matrix.org</a></td> </tr>
 </table>
 
-Chatroom for talking about radio and the activity of the hackerspace's ham radio club -- SP7HACK.
+Chatroom for talking about radio and the activity of the hackerspace's ham radio club – SP7HACK.
 
 ### HSŁ: Crypto party CTF security
 <table>
