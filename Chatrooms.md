@@ -57,6 +57,40 @@ A channel with the moderation limited to the minimum, out of the control of the 
 
 Though it may seem different, one sometimes has to leave the basement. Even a hacker needs fresh air. This channel is for arranging walks and trips and for posting live photos from interesting places in the real world.
 
+### HSŁ: AI
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/+3A84Gc2v__A2MWM0">t.me/+3A84Gc2v__A2MWM0</a></td> </tr>
+<!-- <tr> <td><strong>IRC</strong></td> <td>--</td> </tr> -->
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-ai:matrix.org">#hs-ldz-ai:matrix.org</a></td> </tr>
+</table>
+
+Chatroom for talking on AI-related topics. Created so that our main chat is not focused so much on one topic during the ChatGPT hype ;)
+
+### HSŁ: Druk 3D (_3D printing_)
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hslodz_3d">https://t.me/hslodz_3d</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-druk3d:matrix.org">#hs-ldz-druk3d:matrix.org</a></td> </tr>
+</table>
+
+Chatroom for talking about 3D printing. Originally created due to 3D printing workshops that we organized. Soon it turned into a channel dedicated to the hackerspace's 3D printing infrastructure, due to the increasing number of printers, people interested and related projects.
+
+### HSŁ: Ham radio
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="#">(pending)</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hsl-ham-radio:matrix.org">#hsl-ham-radio:matrix.org</a></td> </tr>
+</table>
+
+Chatroom for talking about radio and the activity of the hackerspace's ham radio club -- SP7HACK.
+
+### HSŁ: Crypto party CTF security
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hakierspejs_cryptoparty">https://t.me/hakierspejs_cryptoparty</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hakierspejs-ctf:matrix.org">#hakierspejs-ctf:matrix.org</a></td> </tr>
+</table>
+
+Kanał związany z organizowanymi przez nas we współpracy [Hack The Box](https://hackthebox.com/) wydarzeniami, na których uczymy się rozwiązywać [CTF-y](https://sekurak.pl/jak-gdzie-zaczac-przygode-z-it-security/).
+Chatroom related to the events organized in cooperation with [Hack The Box](https://hackthebox.com/), on which we are learning to solve [CTFs](https://en.wikipedia.org/wiki/Capture_the_flag_(cybersecurity)).
+
 ### HSŁ: Maszynownia (_machine room_)
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hslodzbot">t.me/hslodzbot</a></td> </tr>
@@ -65,6 +99,8 @@ Though it may seem different, one sometimes has to leave the basement. Even a ha
 </table>
 
 A channel used for testing bots. Also various technical notifications are sent on it, for example about failures or restarts of various bots. Of course it can also be used as the third channel for discussions, if there is such a need. Mod permissions are granted to everyone who asks for them.
+
+Apart from those, there are also several internal channels that we use for coordination during events, trips or infrastructure management -- for obvious reasons we don't list those on the public Wiki.
 
 
 ## Disclaimer
