@@ -5,12 +5,14 @@ According to the [Statute](https://statut.hs-ldz.pl/) of our association, being 
 To become a formal member, read the [Statute](https://statut.hs-ldz.pl/) (_currently only a Polish version is available_), make sure you agree with it, fill in the [membership declaration](https://raw.githubusercontent.com/hakierspejs/statut/master/deklaracja/deklaracja.pdf) and bring it to someone from the Management Board. Next, contact Alex (@a44ce20e03 on Telegram), so that he will grant you access to the HQ.
 
 ## Management Board
-The current (for the 27 November 2024 – 26 November 2026 term) Management Board members are:
+The current (for the 30 July 2025 – 26 November 2026 term) Management Board members are:
 * @d33tah
 * @kujaw
-* @SP7Q
 * @Polimerek
-* @kasesag
+* @Paliguma
+* @kotlovecrafta
+* @rux-one
+* @Inoru the Goatie
 
 The detailed role of the Management Board is described in the Statute, but it mostly involves taking care of the Hackerspace budget and representing our organization in front of other organizations and of public authorities. In practice, the Management Board also deals with solving conflicts within our society.
 
